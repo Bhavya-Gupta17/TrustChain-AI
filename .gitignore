@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+.env
+*.db
+backend/veritas.db
+backend/veritas.db-shm
+backend/veritas.db-wal
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+.env

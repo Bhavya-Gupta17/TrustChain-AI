@@ -1,0 +1,1 @@
+Synthetic demo scenarios are embedded in backend/app/scenarios.py. Do not use real customer, bank, or vendor documents in this hackathon demo.

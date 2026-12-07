@@ -1,0 +1,767 @@
+{
+  "schema": "trustchain.decision-trace/1.0",
+  "decision_id": "DEC-9321EE05",
+  "case_name": "OCR misread \u2014 Northstar Supplies",
+  "created_at": "2026-12-05T21:37:06.480956+00:00",
+  "engine_version": "2.0.0",
+  "integrity": {
+    "trace_hash": "1665e0451142a8b74b9be5eafb9f91b6b88da0367bdc57abc74cdef68d677d88",
+    "recomputed_matches": true,
+    "audit_hash": "5cc26a7ff6c0b78a803123ad09f97c73bdd5645a1f6b9bd6c78deb7781ae11b1"
+  },
+  "sources": [
+    {
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "locator": "INV-DOC-007.pdf",
+      "file_sha256": null,
+      "evidence_ids": [
+        "EV-001",
+        "EV-002",
+        "EV-003",
+        "EV-004",
+        "EV-005",
+        "EV-006"
+      ]
+    },
+    {
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "locator": "PO-DOC-007.pdf",
+      "file_sha256": null,
+      "evidence_ids": [
+        "EV-007",
+        "EV-008",
+        "EV-009",
+        "EV-010",
+        "EV-011",
+        "EV-012"
+      ]
+    },
+    {
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "locator": "GR-DOC-007.pdf",
+      "file_sha256": null,
+      "evidence_ids": [
+        "EV-013",
+        "EV-014",
+        "EV-015",
+        "EV-016",
+        "EV-017",
+        "EV-018"
+      ]
+    },
+    {
+      "source_id": "VENDOR-DOC-007",
+      "source_type": "vendor_record",
+      "locator": "VENDOR-DOC-007.pdf",
+      "file_sha256": null,
+      "evidence_ids": [
+        "EV-019",
+        "EV-020",
+        "EV-021"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-001",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "vendor",
+      "value": "Northstar Supplies",
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": 0.8,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-002",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "document_number",
+      "value": "NS-1207",
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-003",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "amount",
+      "value": 128000.0,
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "CONFLICTED",
+      "extraction_confidence": 0.6,
+      "snippet": "Total 1,28,000 (low-contrast scan)",
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-004",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "currency",
+      "value": "INR",
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-005",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "quantity",
+      "value": 100.0,
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": 0.8,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-006",
+      "source_id": "INV-DOC-007",
+      "source_type": "invoice",
+      "field": "purchase_order",
+      "value": "PO-707",
+      "source_locator": "INV-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": 0.8,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-007",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "vendor",
+      "value": "Northstar Supplies",
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-008",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "document_number",
+      "value": "PO-707",
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-009",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "amount",
+      "value": 80000.0,
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "CONFLICTED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-010",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "currency",
+      "value": "INR",
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-011",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "quantity",
+      "value": 100.0,
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-012",
+      "source_id": "PO-DOC-007",
+      "source_type": "purchase_order",
+      "field": "purchase_order",
+      "value": "PO-707",
+      "source_locator": "PO-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-013",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "vendor",
+      "value": "Northstar Supplies",
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-014",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "document_number",
+      "value": "GR-907",
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-015",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "currency",
+      "value": "INR",
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-016",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "quantity",
+      "value": 100.0,
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-017",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "purchase_order",
+      "value": "PO-707",
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-018",
+      "source_id": "GR-DOC-007",
+      "source_type": "goods_receipt",
+      "field": "received_quantity",
+      "value": 100.0,
+      "source_locator": "GR-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-019",
+      "source_id": "VENDOR-DOC-007",
+      "source_type": "vendor_record",
+      "field": "vendor",
+      "value": "Northstar Supplies",
+      "source_locator": "VENDOR-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-020",
+      "source_id": "VENDOR-DOC-007",
+      "source_type": "vendor_record",
+      "field": "document_number",
+      "value": "V-002",
+      "source_locator": "VENDOR-DOC-007.pdf",
+      "status": "VERIFIED",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    },
+    {
+      "evidence_id": "EV-021",
+      "source_id": "VENDOR-DOC-007",
+      "source_type": "vendor_record",
+      "field": "currency",
+      "value": "INR",
+      "source_locator": "VENDOR-DOC-007.pdf",
+      "status": "INFORMATIONAL",
+      "extraction_confidence": null,
+      "snippet": null,
+      "file_sha256": null
+    }
+  ],
+  "reasoning_path": [
+    {
+      "step": 1,
+      "type": "EVIDENCE_COLLECTION",
+      "statement": "Collected 21 evidence items from 4 source document(s).",
+      "evidence_ids": [],
+      "rule_ids": []
+    },
+    {
+      "step": 2,
+      "type": "POLICY_CHECK",
+      "statement": "Purchase order is mandatory: Found PO-707 \u2192 PASSED [uses EV-008=purchase_order.document_number]",
+      "evidence_ids": [
+        "EV-008"
+      ],
+      "rule_ids": [
+        "PO_PRESENT"
+      ]
+    },
+    {
+      "step": 3,
+      "type": "POLICY_CHECK",
+      "statement": "Invoice amount must match PO within configured tolerance: Invoice=128000.00; PO=80000.00; delta=48000.00 (+60.00%); tolerance=0.01 \u2192 FAILED [uses EV-003=invoice.amount, EV-009=purchase_order.amount]",
+      "evidence_ids": [
+        "EV-003",
+        "EV-009"
+      ],
+      "rule_ids": [
+        "AMOUNT_MATCH"
+      ]
+    },
+    {
+      "step": 4,
+      "type": "POLICY_CHECK",
+      "statement": "Invoice and PO currencies must match: Invoice=INR; PO=INR \u2192 PASSED [uses EV-004=invoice.currency, EV-010=purchase_order.currency]",
+      "evidence_ids": [
+        "EV-004",
+        "EV-010"
+      ],
+      "rule_ids": [
+        "CURRENCY_MATCH"
+      ]
+    },
+    {
+      "step": 5,
+      "type": "POLICY_CHECK",
+      "statement": "Invoice vendor must match PO vendor: Invoice=Northstar Supplies; PO=Northstar Supplies; name similarity=1.00 \u2192 PASSED [uses EV-001=invoice.vendor, EV-007=purchase_order.vendor]",
+      "evidence_ids": [
+        "EV-001",
+        "EV-007"
+      ],
+      "rule_ids": [
+        "VENDOR_MATCH"
+      ]
+    },
+    {
+      "step": 6,
+      "type": "POLICY_CHECK",
+      "statement": "Invoice PO reference must match supplied PO: Invoice reference=PO-707; PO=PO-707 \u2192 PASSED [uses EV-006=invoice.purchase_order, EV-008=purchase_order.document_number]",
+      "evidence_ids": [
+        "EV-006",
+        "EV-008"
+      ],
+      "rule_ids": [
+        "PO_REFERENCE_MATCH"
+      ]
+    },
+    {
+      "step": 7,
+      "type": "POLICY_CHECK",
+      "statement": "Goods receipt is required: Found GR-907 \u2192 PASSED [uses EV-014=goods_receipt.document_number]",
+      "evidence_ids": [
+        "EV-014"
+      ],
+      "rule_ids": [
+        "GR_PRESENT"
+      ]
+    },
+    {
+      "step": 8,
+      "type": "POLICY_CHECK",
+      "statement": "Received quantity must cover ordered quantity: Expected=100.0; received=100.0 \u2192 PASSED [uses EV-011=purchase_order.quantity, EV-018=goods_receipt.received_quantity]",
+      "evidence_ids": [
+        "EV-011",
+        "EV-018"
+      ],
+      "rule_ids": [
+        "QUANTITY_RECEIVED"
+      ]
+    },
+    {
+      "step": 9,
+      "type": "POLICY_CHECK",
+      "statement": "Invoice must not bill more than was received: Billed=100.0; received=100.0 \u2192 PASSED [uses EV-005=invoice.quantity, EV-018=goods_receipt.received_quantity]",
+      "evidence_ids": [
+        "EV-005",
+        "EV-018"
+      ],
+      "rule_ids": [
+        "QUANTITY_BILLED"
+      ]
+    },
+    {
+      "step": 10,
+      "type": "POLICY_CHECK",
+      "statement": "Vendor master record should be present: Found V-002 \u2192 PASSED [uses EV-020=vendor_record.document_number, EV-019=vendor_record.vendor]",
+      "evidence_ids": [
+        "EV-020",
+        "EV-019"
+      ],
+      "rule_ids": [
+        "VENDOR_RECORD_PRESENT"
+      ]
+    },
+    {
+      "step": 11,
+      "type": "UNCERTAINTY_NOTE",
+      "statement": "invoice.vendor was extracted with confidence 0.80 (no snippet).",
+      "evidence_ids": [
+        "EV-001"
+      ],
+      "rule_ids": []
+    },
+    {
+      "step": 12,
+      "type": "UNCERTAINTY_NOTE",
+      "statement": "invoice.amount was extracted with confidence 0.60 (snippet: Total 1,28,000 (low-contrast scan)).",
+      "evidence_ids": [
+        "EV-003"
+      ],
+      "rule_ids": []
+    },
+    {
+      "step": 13,
+      "type": "UNCERTAINTY_NOTE",
+      "statement": "invoice.quantity was extracted with confidence 0.80 (no snippet).",
+      "evidence_ids": [
+        "EV-005"
+      ],
+      "rule_ids": []
+    },
+    {
+      "step": 14,
+      "type": "UNCERTAINTY_NOTE",
+      "statement": "invoice.purchase_order was extracted with confidence 0.80 (no snippet).",
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "rule_ids": []
+    },
+    {
+      "step": 15,
+      "type": "HIERARCHY",
+      "statement": "Applied decision hierarchy (POL-H2): proposed ESCALATE. Material evidence conflicts require human review before a financial decision.",
+      "evidence_ids": [
+        "EV-003",
+        "EV-009"
+      ],
+      "rule_ids": [
+        "POL-H2"
+      ]
+    },
+    {
+      "step": 16,
+      "type": "CONFIDENCE",
+      "statement": "Evidence quality 0.60 (sufficiency 1.00 \u00d7 extraction 0.60 \u00d7 match 1.00) gives prior 0.79; pattern ESCALATE|AMOUNT_MATCH:>10% has 0 labelled outcome(s) \u2192 calibrated confidence 0.79 [0.43, 1.00], status prior_only.",
+      "evidence_ids": [],
+      "rule_ids": []
+    },
+    {
+      "step": 17,
+      "type": "DECISION",
+      "statement": "Final decision: ESCALATE.",
+      "evidence_ids": [],
+      "rule_ids": [
+        "POL-H2"
+      ]
+    }
+  ],
+  "uncertainty": {
+    "items": [
+      {
+        "id": "UN-1",
+        "kind": "LOW_EXTRACTION_CONFIDENCE",
+        "severity": "MEDIUM",
+        "description": "invoice.vendor was extracted with confidence 0.80 (no snippet).",
+        "evidence_ids": [
+          "EV-001"
+        ]
+      },
+      {
+        "id": "UN-2",
+        "kind": "LOW_EXTRACTION_CONFIDENCE",
+        "severity": "MEDIUM",
+        "description": "invoice.amount was extracted with confidence 0.60 (snippet: Total 1,28,000 (low-contrast scan)).",
+        "evidence_ids": [
+          "EV-003"
+        ]
+      },
+      {
+        "id": "UN-3",
+        "kind": "LOW_EXTRACTION_CONFIDENCE",
+        "severity": "MEDIUM",
+        "description": "invoice.quantity was extracted with confidence 0.80 (no snippet).",
+        "evidence_ids": [
+          "EV-005"
+        ]
+      },
+      {
+        "id": "UN-4",
+        "kind": "LOW_EXTRACTION_CONFIDENCE",
+        "severity": "MEDIUM",
+        "description": "invoice.purchase_order was extracted with confidence 0.80 (no snippet).",
+        "evidence_ids": [
+          "EV-006"
+        ]
+      }
+    ],
+    "missing_information": [],
+    "evidence_sufficiency": 1.0
+  },
+  "conflicts": [
+    {
+      "id": "CF-1",
+      "type": "AMOUNT_MISMATCH",
+      "severity": "HIGH",
+      "field": "amount",
+      "sources": [
+        "INV-DOC-007",
+        "PO-DOC-007"
+      ],
+      "values": [
+        128000.0,
+        80000.0
+      ],
+      "message": "Invoice amount differs from purchase order.",
+      "evidence_ids": [
+        "EV-003",
+        "EV-009"
+      ],
+      "rule_id": "AMOUNT_MATCH"
+    }
+  ],
+  "policy": {
+    "constraints": [
+      {
+        "id": "POL-H1",
+        "text": "An exact duplicate of an already-approved invoice is rejected.",
+        "triggered": false,
+        "decisive": false
+      },
+      {
+        "id": "POL-H2",
+        "text": "Any HIGH-severity conflict is escalated to a human and never auto-resolved.",
+        "triggered": true,
+        "decisive": true
+      },
+      {
+        "id": "POL-H3",
+        "text": "Missing mandatory evidence (purchase order, goods receipt) means REQUEST_EVIDENCE; never approve or reject on absent evidence.",
+        "triggered": false,
+        "decisive": false
+      },
+      {
+        "id": "POL-H4",
+        "text": "Lower-severity inconsistencies are escalated for review.",
+        "triggered": false,
+        "decisive": false
+      },
+      {
+        "id": "POL-H5",
+        "text": "Missing supporting evidence (e.g. vendor master) requests that evidence before approval.",
+        "triggered": false,
+        "decisive": false
+      },
+      {
+        "id": "POL-G1",
+        "text": "Auto-approval requires calibrated confidence >= 0.75; otherwise escalate.",
+        "triggered": false,
+        "decisive": false
+      },
+      {
+        "id": "POL-A1",
+        "text": "Language models may only propose fields grounded in source text; rules alone decide.",
+        "triggered": false,
+        "decisive": false
+      }
+    ],
+    "checks": [
+      {
+        "rule_id": "PO_PRESENT",
+        "description": "Purchase order is mandatory",
+        "result": "PASSED",
+        "details": "Found PO-707",
+        "evidence_ids": [
+          "EV-008"
+        ],
+        "policy_ref": "POL-H3"
+      },
+      {
+        "rule_id": "AMOUNT_MATCH",
+        "description": "Invoice amount must match PO within configured tolerance",
+        "result": "FAILED",
+        "details": "Invoice=128000.00; PO=80000.00; delta=48000.00 (+60.00%); tolerance=0.01",
+        "evidence_ids": [
+          "EV-003",
+          "EV-009"
+        ],
+        "policy_ref": "POL-H2"
+      },
+      {
+        "rule_id": "CURRENCY_MATCH",
+        "description": "Invoice and PO currencies must match",
+        "result": "PASSED",
+        "details": "Invoice=INR; PO=INR",
+        "evidence_ids": [
+          "EV-004",
+          "EV-010"
+        ],
+        "policy_ref": "POL-H2"
+      },
+      {
+        "rule_id": "VENDOR_MATCH",
+        "description": "Invoice vendor must match PO vendor",
+        "result": "PASSED",
+        "details": "Invoice=Northstar Supplies; PO=Northstar Supplies; name similarity=1.00",
+        "evidence_ids": [
+          "EV-001",
+          "EV-007"
+        ],
+        "policy_ref": "POL-H2"
+      },
+      {
+        "rule_id": "PO_REFERENCE_MATCH",
+        "description": "Invoice PO reference must match supplied PO",
+        "result": "PASSED",
+        "details": "Invoice reference=PO-707; PO=PO-707",
+        "evidence_ids": [
+          "EV-006",
+          "EV-008"
+        ],
+        "policy_ref": "POL-H2"
+      },
+      {
+        "rule_id": "GR_PRESENT",
+        "description": "Goods receipt is required",
+        "result": "PASSED",
+        "details": "Found GR-907",
+        "evidence_ids": [
+          "EV-014"
+        ],
+        "policy_ref": "POL-H3"
+      },
+      {
+        "rule_id": "QUANTITY_RECEIVED",
+        "description": "Received quantity must cover ordered quantity",
+        "result": "PASSED",
+        "details": "Expected=100.0; received=100.0",
+        "evidence_ids": [
+          "EV-011",
+          "EV-018"
+        ],
+        "policy_ref": "POL-H4"
+      },
+      {
+        "rule_id": "QUANTITY_BILLED",
+        "description": "Invoice must not bill more than was received",
+        "result": "PASSED",
+        "details": "Billed=100.0; received=100.0",
+        "evidence_ids": [
+          "EV-005",
+          "EV-018"
+        ],
+        "policy_ref": "POL-H2"
+      },
+      {
+        "rule_id": "VENDOR_RECORD_PRESENT",
+        "description": "Vendor master record should be present",
+        "result": "PASSED",
+        "details": "Found V-002",
+        "evidence_ids": [
+          "EV-020",
+          "EV-019"
+        ],
+        "policy_ref": "POL-H5"
+      }
+    ]
+  },
+  "confidence": {
+    "value": 0.79,
+    "low": 0.433,
+    "high": 1.0,
+    "prior": 0.79,
+    "observations": {
+      "correct": 0,
+      "incorrect": 0,
+      "n": 0
+    },
+    "status": "prior_only",
+    "signature": "ESCALATE|AMOUNT_MATCH:>10%",
+    "method": "Beta posterior; prior from evidence quality, updated by labelled outcomes (approx. 95% credible interval)",
+    "factors": {
+      "evidence_sufficiency": 1.0,
+      "extraction_reliability": 0.6,
+      "match_certainty": 1.0,
+      "evidence_quality": 0.6
+    }
+  },
+  "decision": {
+    "proposed": "ESCALATE",
+    "final": "ESCALATE",
+    "gated_by_confidence": false,
+    "rationale": "Material evidence conflicts require human review before a financial decision."
+  },
+  "outcome": {
+    "predicted": "ESCALATE",
+    "actual": "APPROVE",
+    "match": false,
+    "recorded_at": "2026-12-05T21:37:06.488519+00:00",
+    "event": "invoice amount mis-read from scan",
+    "notes": "",
+    "brier_term": 0.6241,
+    "confidence_update": {
+      "signature": "ESCALATE|AMOUNT_MATCH:>10%",
+      "before": 0.79,
+      "after": 0.632,
+      "delta": -0.158
+    }
+  },
+  "error_attribution": {
+    "verified": true,
+    "components": [
+      "invoice.amount"
+    ],
+    "counterfactuals": [
+      {
+        "change": "Apply corrected values: invoice.amount \u2192 80000",
+        "new_decision": "APPROVE",
+        "matches_actual": true
+      }
+    ],
+    "category": "EXTRACTION_ERROR",
+    "stage": "extraction",
+    "explanation": "Replaying with the corrected value(s) changes the decision from ESCALATE to APPROVE (the correct outcome). invoice.amount extraction confidence 0.60.",
+    "recommended_action": "Lower trust in these fields, require human confirmation when extraction confidence is low, or improve OCR/extraction for this layout."
+  }
+}

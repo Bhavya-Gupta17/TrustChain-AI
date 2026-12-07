@@ -1,0 +1,4 @@
+-r requirements.txt
+pypdfium2>=4.30,<5
+pytesseract>=0.3.13,<1
+Pillow>=10,<12
